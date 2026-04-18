@@ -1,0 +1,18 @@
+{
+    "android": {
+        "debug": {
+            "keystore": "space-shooter-release.keystore",
+            "storePassword": "spaceshooter123",
+            "alias": "space-shooter",
+            "password": "spaceshooter123",
+            "keystoreType": ""
+        },
+        "release": {
+            "keystore": "space-shooter-release.keystore",
+            "storePassword": "spaceshooter123",
+            "alias": "space-shooter",
+            "password": "spaceshooter123",
+            "keystoreType": ""
+        }
+    }
+}
